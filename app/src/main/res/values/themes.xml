@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Appointment" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D1F3C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#4FC3F7</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">#0D1F3C</item>
+        <item name="android:navigationBarColor">#0D1F3C</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#0A1628</item>
+    </style>
+</resources>
